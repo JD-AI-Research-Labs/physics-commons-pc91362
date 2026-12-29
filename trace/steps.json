@@ -1,0 +1,30 @@
+{
+  "problem": "PC-91362",
+  "scope": "Selected technical tool input and output excerpts from the primary session, UTC. The third input excerpts the substitution for an independent modulus check on a temporary copy. The final command runs the original files. Parallel sessions omitted.",
+  "events": [
+    {
+      "start_utc": "2026-12-29T22:52:06.363Z",
+      "input_excerpt": "python3.11 -IB symmetry.py",
+      "returned_utc": "2026-12-29T22:52:06.799Z",
+      "output_excerpt": "exact ray actions 180 group 6000\nfixed-point sum 24885612000 orbits 4147602"
+    },
+    {
+      "start_utc": "2026-12-29T22:52:53.376Z",
+      "input_excerpt": "shasum -a 256 verify.cpp symmetry.py",
+      "returned_utc": "2026-12-29T22:52:53.542Z",
+      "output_excerpt": "4741ace0d534e2a8c86b5c4f9cbe1f31e9ed12de39ec02559bc9114741c3cabc  verify.cpp\nef8277cd0b55f75e4980d06d31df1d2a96819aef129774f777af00a1ec485439  symmetry.py"
+    },
+    {
+      "start_utc": "2026-12-29T22:53:00.906Z",
+      "input_excerpt": "s/prime=31, root=2/prime=11, root=3/",
+      "returned_utc": "2026-12-29T22:53:18.670Z",
+      "output_excerpt": "first 0 representatives 3103444\nfirst 1 representatives 1044158\ngroup 6000 representatives 4147602 weight 24883200000\nmod 11 root 3 checked 4147602 all rank 15"
+    },
+    {
+      "start_utc": "2026-12-29T22:53:09.307Z",
+      "input_excerpt": "c++ -std=c++17 -O3 verify.cpp -o verify && ./verify && python3.11 -IB symmetry.py",
+      "returned_utc": "2026-12-29T22:53:18.670Z",
+      "output_excerpt": "first 0 representatives 3103444\nfirst 1 representatives 1044158\ngroup 6000 representatives 4147602 weight 24883200000\nmod 31 root 2 checked 4147602 all rank 15\nexact ray actions 180 group 6000\nfixed-point sum 24885612000 orbits 4147602"
+    }
+  ]
+}
